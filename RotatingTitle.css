@@ -1,0 +1,38 @@
+.rotating-title-wrapper {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.msa-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #111;
+}
+
+.title-container {
+  position: relative;
+  width: 150px; /* Adjust to your widest word */
+  height: 40px;
+}
+
+.title {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2563eb; /* Blue-ish */
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.title.visible {
+  opacity: 1;
+}
+
+.title.hidden {
+  opacity: 0;
+}
